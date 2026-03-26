@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- <button onclick="car.start()">Start Car</button>
+    <center>
+    <div><h1 id="title">HELLO</h1>
+    <button onclick="changeText()">click</button></div></center> -->
+   <!-- <div id="box">
+  <h1>Heading</h1>
+  <p>Paragraph 1</p>
+  <p>Paragraph 2</p>
+</div> -->
+  <div id="loginDiv">
+    <input type="text" id="username" placeholder="Enter Name">
+    <button onclick="login()">Login</button>
+  </div>
+
+  <div id="welcomeDiv" style="display:none;">
+    <h2 id="welcomeText"></h2>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+    <script>
+    
+//         function changeText() {
+//             document.getElementById("title").innerHTML = "Welcome to JavaScript";
+//         }
+
+//         const person = {
+//             name: "Boomi",
+//             age: 21,
+//             city: "sivaganga"
+//         }
+//         person.job = "developer";
+//         person.age = 22;
+//         delete person.city;
+//         for (let key in person) {
+//             console.log(key + ":" + person[key]);
+//         }
+//         const arr1 = [1, 2, 3];
+//         const arr2 = [4, 5, 6];
+//         const user = { name: "Boomi", city: "sivaganga" };
+//         const details = { course: "fullstack", job: "developer" };
+//         const merged = { ...user, ...details };
+//         const all = [...arr1, ...arr2];
+//         const copyUser = { ...user };
+//         copyUser.name = "Boomi Nathan";
+//         const fruits = ["apple", "banana", "orange"];
+//         const [a, b, c] = fruits;
+//         const student = {
+//             name: "Boomi nathan",
+//             age: 21,
+//             city: "sivaganga"
+//         };
+//         const { name, age, city } = student;
+//         console.log(person);
+//         console.log(all);
+//         console.log(merged);
+//         console.log(user.name);
+//         console.log(a);
+//         console.log(b);
+//         console.log(c);
+//         console.log(name);
+//         console.log(age);
+//         console.log(city);
+//         let car = {
+//   color: "red",
+//   model: "BMW",
+//   speed: 120,
+//   start: function() {
+//     console.log("Car started");
+//   }
+// };  
+// console.log(car.start());
+// let para = document.querySelector("p");
+// console.log(para.previousElementSibling);
+ let user = localStorage.getItem("loggedUser");
+
+    if (user) {
+      showWelcome(user);
+    }
+
+    function login() {
+      let name = document.getElementById("username").value;
+
+      if (name !== "") {
+        localStorage.setItem("loggedUser", name);
+        showWelcome(name);
+      }
+    }
+
+    function logout() {
+      localStorage.("loggedUser");
+      location.reload();
+    }
+
+    function showWelcome(name) {
+      document.getElementById("loginDiv").style.display = "none";
+      document.getElementById("welcomeDiv").style.display = "block";
+      document.getElementById("welcomeText").innerText = "Welcome " + name;
+    }
+
+</script>
+
+</body>
+
+</html>

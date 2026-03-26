@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1,Prime Number
+
+//         let num=Number("Enter a number:");
+//         function isPrime(num) {
+//     if (num <= 1) {
+//         return false; // prime numbers must be greater than 1
+//     }
+
+//     for (let i = 2; i < num; i++) {
+//         if (num % i === 0) {
+//             return false; // divisible by another number
+//         }
+//     }
+
+//     return true; // no divisors found
+// }
+// console.log(isPrime(num)); // true
+
+         //2,ADD or Even Number
+         
+// let num = Number(prompt("Enter a number:"));
+
+// if (num % 2 === 0) {
+//     console.log("Even Number");
+// } else {
+//     console.log("Odd Number");
+// }
+  
+//          
+
+    // 3,Neon Number 
+
+//     let num = Number(prompt("Enter a number:"));
+
+// let square = num * num;
+// let sum = 0;
+
+// while (square > 0) {
+//     let digit = square % 10;
+//     sum = sum + digit;
+//     square = Math.floor(square / 10);
+// }
+
+// if (sum === num) {
+//     console.log("Neon Number");
+// } else {
+//     console.log("Not a Neon Number");
+// }
+       
+       //4,Armstrong Number
+
+// let num = Number(prompt("Enter a number:"));
+
+// let temp = num;
+// let digits = num.toString().length;
+// let sum = 0;                                                    
+// while (temp > 0) {
+//     let digit = temp % 10;
+//     sum = sum + Math.pow(digit, digits);
+//     temp = Math.floor(temp / 10);
+// }
+
+// if (sum === num) {
+//     console.log("Armstrong Number");
+// } else {
+//     console.log("Not an Armstrong Number");
+// }
+
+       //5,Spy Number
+
+//       let num = (parseInt(prompt("Enter a number:")));
+
+// let sum = 0;
+// let product = 1;
+
+// for (let digit of num.toString()) {
+//     sum += Number(digit);
+//     product *= Number(digit);
+// }
+
+// if (sum == product)
+//     console.log("Spy Number");
+// else
+//     console.log("Not a Spy Number");
+              
+          //6,Palindrome Number
+
+//           let num = parseInt(prompt("Enter a number:"));
+
+// let str = num.toString();
+// let reversed = str.split("").reverse().join("");
+
+// if (str === reversed)
+//     console.log("Palindrome");
+// else
+//     console.log("Not Palindrome");
+
+
+        //7,Perfect Number
+
+//        let num = parseInt(prompt("Enter a number:"));
+// let sum = 0;
+
+// for (let i = 1; i < num; i++) {
+//     if (num % i === 0) {
+//         sum += i;
+//     }
+// }
+
+// if (sum === num)
+//     console.log("Perfect Number");
+// else
+//     console.log("Not a Perfect Number");
+
+       //8,Sum of digits
+
+//        let num = parseInt(prompt("Enter a number:"));
+// let sum = 0;
+
+// for (let digit of num.toString()) {
+//     sum += Number(digit);
+// }
+
+// console.log("Sum of digits =", sum);
+   
+       //9,Finding digits
+
+//       let num = parseInt(prompt("Enter a number:"));
+
+// let count = num.toString().length;
+
+// console.log("Total digits =", count);
+//    let arr = [1, 2, 3, 4, 5, 6]; 
+//     function countEven(arr){
+//         let count = 0;
+//         for(let num of arr){
+//             if(num % 2 === 0){
+//                 count++;
+//             }
+//             if(num % 2 == 0){
+//                console.log(num);
+//             }
+//         }
+//         return count;
+//     }
+//     console.log("Total even numbers =", countEven(arr));
+
+//    function reverseString(str) {
+//     let reversed = "";
+
+//     for (let i = str.length - 1; i >= 0; i--) {
+//         reversed += str[i];
+//     }
+
+//     return reversed;
+// }
+
+// console.log(reverseString("hello")); 
+
+
+// let ar=[1,2,3,4,5];
+// let arr= new Array();
+// let j=0;
+// for(let i=ar.length-1;i>=0;i--){
+//     arr[j]=ar[i]
+//     j++;
+// }
+// console.log(arr)
+   
+// let balance = 1000;
+
+// let option = Number(prompt(
+// "Mini ATM\n" +
+// "1. Check Balance\n" +
+// "2. Withdraw\n" +
+// "3. Deposit\n" +
+// "Enter your option:"
+// ));
+
+// switch(option) {
+
+//   case 1:
+//     alert("Your Balance is: " + balance);
+//     break;
+
+//   case 2:
+//     let withdraw = Number(prompt("Enter amount to withdraw:"));
+//     if(withdraw <= balance){
+//       balance = balance - withdraw;
+//       alert("Withdraw Successful\nRemaining Balance: " + balance);
+//     } else {
+//       alert("Insufficient Balance");
+//     }
+//     break;
+
+//   case 3:
+//     let deposit = Number(prompt("Enter amount to deposit:"));
+//     balance = balance + deposit;
+//     alert("Deposit Successful\nNew Balance: " + balance);
+//     break;
+
+//   default:
+//     alert("Invalid Option");
+
+let category = prompt(
+  "Choose Category:\n1 - Tamil\n2 - English"
+);
+
+if (category == 1) {
+
+  // AUTHOR (Tamil)
+  let author = prompt(
+    "Choose Tamil Artist:\n1 - Anirudh\n2 - A.R Rahman"
+  );
+
+  if (author == 1) {
+  let type=prompt("song type:\n1 - Sad Songs \n2 - Love Songs")
+  if(type==1){
+    // ANIRUDH SONGS
+    let song = prompt(
+      "Anirudh Sad Songs:\n1 - Po Nee Po \n2 - Why This Kolaveri Di"
+    );
+
+    if (song == 1) {
+     document.write("Playing:  Po Nee Po 🎵");
+    }
+    else if (song == 2) {
+      document.write("Playing: Why This Kolaveri Di 🔥");
+    }
+    else {
+     document.write("Invalid Song");
+    }
+    }
+     if(type==2){
+      let song = prompt(
+      "Anirudh Love Songs:\n1 - Kannazhaga \n2 -Thangamey"
+    );
+
+    if (song == 1) {
+     document.write("Playing:  Kannazhaga 🎵");
+    }
+    else if (song == 2) {
+      document.write("Playing:Thangamey 🔥");
+    }
+    else {
+     document.write("Invalid Song");
+    }
+  
+  }
+  else if (author == 2) {
+    let type=prompt("song type:\n1 - Sad Songs \n2 - Love Songs")
+  if(type==1){
+    // ARR SONGS
+    let song = prompt(
+      "A.R Rahman Songs:\n1 - Sad Songs\n2 - Love Songs"
+    );
+    if (song == 1) {
+      document.write("Playing: Jai Ho 🎶");
+    }
+    else if (song == 2) {
+      document.write("Playing: Muqabla 🎧");
+    }
+    else {
+      document.write("Invalid Song");
+    }
+
+  }
+  else {
+    document.write("Invalid Artist");
+  }
+
+}
+}
+else if (category == 2) {
+
+  // AUTHOR (English)
+  let author = prompt(
+    "Choose English Artist:\n1 - Ed Sheeran\n2 - Imagine Dragons"
+  );
+
+  if (author == 1) {
+
+    let song = prompt(
+      "Ed Sheeran Songs:\n1 - Shape of You\n2 - Perfect"
+    );
+
+    if (song == 1) {
+      document.write("Playing: Shape of You 🎵");
+    }
+    else if (song == 2) {
+      document.write("Playing: Perfect ❤️");
+    }
+    else {
+      document.write("Invalid Song");
+    }
+
+  }
+  else if (author == 2) {
+
+    let song = prompt(
+      "Imagine Dragons Songs:\n1 - Believer\n2 - Thunder"
+    );
+
+    if (song == 1) {
+      document.write("Playing: Believer ⚡");
+    }
+    else if (song == 2) {
+      document.write("Playing: Thunder 🔥");
+    }
+    else {
+     document.write("Invalid Song");
+    }
+
+  }
+  else {
+    document.write("Invalid Artist");
+  }
+
+}
+else {
+  document.write("Invalid Category");
+}
+
+
+
+ </script>
+</body>
+</html>
